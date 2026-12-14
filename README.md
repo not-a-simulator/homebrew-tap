@@ -1,7 +1,7 @@
 # Not A Simulator · Homebrew tap
 
 ```sh
-brew install --cask not-a-simulator/tap/not-a-simulator
+brew tap not-a-simulator/tap && brew trust not-a-simulator/tap && brew install --cask not-a-simulator
 ```
 
 [Not A Simulator](https://not-a-simulator.neodigit.fr) shows the live screen of a USB-connected iPhone in its own Mac window and lets you control it with mouse and keyboard (Bluetooth, no developer account, nothing installed on the iPhone). macOS 14 or later.
